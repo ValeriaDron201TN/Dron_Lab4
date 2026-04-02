@@ -1,0 +1,7 @@
+D:\Dron_Lab4\bin\Debug\Dron_Lab4.exe.config
+D:\Dron_Lab4\bin\Debug\Dron_Lab4.exe
+D:\Dron_Lab4\bin\Debug\Dron_Lab4.pdb
+D:\Dron_Lab4\obj\Debug\Dron_Lab4.csproj.AssemblyReference.cache
+D:\Dron_Lab4\obj\Debug\Dron_Lab4.csproj.CoreCompileInputs.cache
+D:\Dron_Lab4\obj\Debug\Dron_Lab4.exe
+D:\Dron_Lab4\obj\Debug\Dron_Lab4.pdb
